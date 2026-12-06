@@ -9,7 +9,7 @@ Nothing. No accounts, ads, analytics or trackers. We do not receive, store or se
 ## Where your data lives
 
 - Jobs, areas and notes are kept in the app's storage on this phone.
-- Photos are saved in Pictures/Maintenance on this phone, one folder per area.
+- Photos are saved in Pictures/Maintenance on this phone, one folder per area, each shrunk to about 200 KB. A job over 10 MB continues as “job part 2”.
 - Photos you pick from the gallery are copied into that folder; the originals are not changed.
 - Reports are saved in Download/Maintenance. You send them yourself when you choose.
 
